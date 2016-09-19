@@ -1,6 +1,6 @@
 Public Static Methods
 
-http://www.datejs.com/images/function.gif today
+ today
 
 Date.today () : Date
 
